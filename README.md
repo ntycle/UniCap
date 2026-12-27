@@ -5,9 +5,10 @@
 # UniCap
 
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
-Miễn phí, nhỏ gọn, không cần cài đặt.
+**Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
 ![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.0-1E88E5)
+![Rust](https://img.shields.io/badge/vi%E1%BA%BFt_b%E1%BA%B1ng-Rust-CE412B?logo=rust)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
@@ -20,6 +21,18 @@ Miễn phí, nhỏ gọn, không cần cài đặt.
 <sub>Giao diện khi đang chụp. Số liệu trong ảnh là dữ liệu mẫu.</sub>
 
 </div>
+
+## Siêu nhẹ, siêu nhanh nhờ Rust
+
+UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kèm trình duyệt hay bộ thư viện nặng nào.
+
+| | |
+|---|---|
+| **Siêu nhẹ** | Bản Windows là một file khoảng **0,5 MB**, tải về chỉ 0,2 MB |
+| **Siêu nhanh** | Nhấn phím tắt, màn hình chụp hiện ra sau khoảng **0,06 giây** |
+| **Ít tốn máy** | Quay video liền 4 phút trên Linux Mint, UniCap dùng chưa tới **6 MB** RAM |
+
+<sub>Số đo của chúng tôi: tốc độ đo trên Windows với hai màn hình Full HD, RAM đo khi quay vùng 640x400. Máy khác có thể chênh lệch.</sub>
 
 ## Tải về
 
@@ -66,7 +79,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Lưu ảnh PNG** khi cần giữ lại
 - **Đổi phím tắt** theo ý bạn
 - **Tiếng Việt và tiếng Anh**
-- **Gọn nhẹ:** viết bằng Rust, bản Windows chỉ khoảng 0,5 MB sau khi giải nén. Chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
+- **Mang theo được:** chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
 
 ## Phím tắt khi đang chụp
 
@@ -168,7 +181,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## English
 
-UniCap is a small, free screenshot and screen recording tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.5 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
 
 ---
 
