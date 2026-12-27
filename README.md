@@ -30,9 +30,9 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 |---|---|
 | **Siêu nhẹ** | Bản Windows là một file khoảng **0,5 MB**, tải về chỉ 0,2 MB |
 | **Siêu nhanh** | Nhấn phím tắt, màn hình chụp hiện ra sau khoảng **0,06 giây** |
-| **Ít tốn máy** | Quay video liền 4 phút trên Linux Mint, UniCap dùng chưa tới **6 MB** RAM |
+| **Ít tốn RAM** | Quay video liền 4 phút trên Linux Mint chỉ dùng khoảng **5,6 MB** RAM |
 
-<sub>Số đo của chúng tôi: tốc độ đo trên Windows với hai màn hình Full HD, RAM đo khi quay vùng 640x400. Máy khác có thể chênh lệch.</sub>
+<sub>Số đo của chúng tôi: tốc độ đo trên Windows với hai màn hình Full HD, máy khác có thể chênh lệch. RAM đo khi quay vùng 640x400 trên Linux Mint, là hệ điều hành tốn ít nhất; Windows và macOS dùng nhiều hơn.</sub>
 
 ## Tải về
 
