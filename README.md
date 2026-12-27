@@ -8,7 +8,7 @@
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
 ![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.0-1E88E5)
-![Rust](https://img.shields.io/badge/vi%E1%BA%BFt_b%E1%BA%B1ng-Rust-CE412B?logo=rust)
+![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
