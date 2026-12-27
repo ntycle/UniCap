@@ -9,6 +9,7 @@
 
 ![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.0-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
+[![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
@@ -37,7 +38,7 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.zip) | 1,6 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,4 MB |
 | **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 1 MB |
 | **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 1 MB |
 
@@ -45,7 +46,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 
 ## Cách dùng
 
-1. **Mở ứng dụng.** Giải nén file tải về, rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (macOS, Linux). Trên macOS, xem [cách mở lần đầu](#mở-lần-đầu-trên-macos).
+1. **Mở ứng dụng.** Trên Windows và Linux, giải nén file tải về rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (Linux). Trên macOS, mở file `.dmg`, kéo `UniCap` sang **Applications**, rồi xem [cách mở lần đầu](#mở-lần-đầu-trên-macos).
 2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng, hoặc nhấp vào một cửa sổ để chụp cả cửa sổ đó.
 3. **Đánh dấu.** Thêm mũi tên, khung, chữ, số thứ tự...
 4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat (macOS: `Cmd+V`).
@@ -62,7 +63,7 @@ Video chưa có âm thanh. Trên macOS cần bản 12.3 trở lên. Trên Linux 
 
 macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quyền chụp màn hình. Bạn chỉ cần làm một lần:
 
-1. Kéo `UniCap` vào thư mục **Applications** rồi nhấp đúp. Khi macOS báo chặn, bấm **Done**.
+1. Mở `UniCap` trong thư mục **Applications**. Khi macOS báo chặn, bấm **Done**.
 2. Mở **System Settings > Privacy & Security**, kéo xuống dưới, bấm **Open Anyway**.
 3. Trong cửa sổ UniCap, bấm **Mở trang cấp quyền**, bật UniCap trong danh sách, rồi quay lại bấm **Mở lại UniCap**.
 
@@ -177,9 +178,13 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 - Bản đầu tiên cho Windows
 
+## Giấy phép
+
+UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và công ty. Bạn được chia sẻ nguyên bản, không được bán, sửa đổi hay đổi tên. Xem [LICENSE](LICENSE) và [thư viện của bên thứ ba](THIRD-PARTY.txt).
+
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.5 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.5 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
