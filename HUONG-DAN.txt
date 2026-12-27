@@ -1,10 +1,19 @@
-UNICAP 1.3.1 - Chụp, đánh dấu, dán vào chat
+UNICAP 1.4.0 - Chụp, quay video, đánh dấu, dán vào chat
 
 1. Mở UniCap.exe (chạy ở khay hệ thống, cạnh đồng hồ).
 2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
    Muốn chụp cả một cửa sổ: rê chuột tới cửa sổ đó cho sáng lên rồi nhấp một cái.
 3. Vẽ mũi tên, khung, chữ... rồi nhấn Enter để chép.
 4. Nhấn Ctrl+V trong ô chat.
+
+QUAY VIDEO
+1. Nhấn Ctrl+Shift+Z, chọn vùng rồi nhấn R (hoặc nút tròn đỏ).
+2. Muốn vẽ khi đang quay: bấm một công cụ trên thanh quay rồi vẽ ngay trong vùng.
+   Nhấn Esc hoặc nhấp phải để trở lại dùng chuột bình thường, hình đã vẽ vẫn còn.
+3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
+   Video MP4 (60 hình/giây, chưa có âm thanh) nằm trong thư mục lưu, cùng chỗ với ảnh.
+Muốn chữ trong video to và nét hơn: phóng to nội dung (Ctrl và +) trước khi quay.
+Hình vẽ trước khi nhấn R không vào video.
 
 CÔNG CỤ
 1 Chọn/dời/sửa   2 Bút   3 Đường thẳng   4 Mũi tên   5 Khung
@@ -14,6 +23,7 @@ PHÍM TẮT KHI ĐANG CHỤP
 Enter hoặc Ctrl+C     Chép ảnh và đóng
 Ctrl+Enter            Chép ngay cả khi đang gõ chữ
 Ctrl+S                Lưu PNG vào thư mục ảnh
+R                     Quay video vùng đang chọn
 Ctrl+Z / Ctrl+Y       Hoàn tác / làm lại
 Ctrl+A                Chọn cả màn hình đang trỏ chuột
 Giữ Shift khi vẽ      Hình vuông, tròn, đường thẳng ngay ngắn

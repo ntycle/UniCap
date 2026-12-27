@@ -4,10 +4,10 @@
 
 # UniCap
 
-**Chụp màn hình, đánh dấu, dán vào chat.**<br>
+**Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 Miễn phí, nhỏ gọn, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.3.1-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.0-1E88E5)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
@@ -26,9 +26,9 @@ Miễn phí, nhỏ gọn, không cần cài đặt.
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap-macOS.zip) | 1,5 MB |
-| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-Ubuntu.tar.gz) | 0,9 MB |
-| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-LinuxMint.tar.gz) | 0,9 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap-macOS.zip) | 1,6 MB |
+| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-Ubuntu.tar.gz) | 1 MB |
+| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-LinuxMint.tar.gz) | 1 MB |
 
 Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
@@ -38,6 +38,14 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng, hoặc nhấp vào một cửa sổ để chụp cả cửa sổ đó.
 3. **Đánh dấu.** Thêm mũi tên, khung, chữ, số thứ tự...
 4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat (macOS: `Cmd+V`).
+
+### Quay video
+
+1. Nhấn `Ctrl+Shift+Z`, chọn vùng rồi nhấn `R` (hoặc nút tròn đỏ).
+2. Muốn vẽ khi đang quay, bấm một công cụ trên thanh quay. Nhấn `Esc` để trở lại dùng chuột bình thường.
+3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
+
+Video chưa có âm thanh. Trên macOS cần bản 12.3 trở lên. Trên Linux Mint, dùng phiên Cinnamon thường, phiên Wayland chưa quay được.
 
 ### Mở lần đầu trên macOS
 
@@ -50,6 +58,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 ## Tính năng
 
 - **Chụp một vùng, một cửa sổ** hoặc cả màn hình
+- **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Đánh dấu:** mũi tên, đường thẳng, khung, elip, bút vẽ, bút dạ quang, chữ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ
@@ -57,7 +66,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Lưu ảnh PNG** khi cần giữ lại
 - **Đổi phím tắt** theo ý bạn
 - **Tiếng Việt và tiếng Anh**
-- **Gọn nhẹ:** viết bằng Rust, bản Windows chỉ khoảng 0,4 MB sau khi giải nén. Chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
+- **Gọn nhẹ:** viết bằng Rust, bản Windows chỉ khoảng 0,5 MB sau khi giải nén. Chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
 
 ## Phím tắt khi đang chụp
 
@@ -65,6 +74,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 |---|---|
 | `Enter` hoặc `Ctrl+C` | Chép ảnh và đóng |
 | `Ctrl+S` | Lưu file PNG |
+| `R` | Quay video vùng đang chọn |
 | `Ctrl+Z` / `Ctrl+Y` | Hoàn tác / làm lại |
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
@@ -91,6 +101,8 @@ Hướng dẫn đầy đủ nằm trong file `HUONG-DAN.txt` của mỗi bản t
 <br>
 
 Bấm **Allow** ở lần chụp đầu tiên. Riêng Ubuntu 22.04 hỏi **Share** ở mỗi lần chụp. Muốn bỏ, hãy đăng xuất, chọn phiên **Ubuntu on Xorg** rồi đăng nhập lại.
+
+Lần quay video đầu tiên trên phiên Wayland, hệ thống hỏi thêm một lần: chọn màn hình có vùng cần quay rồi bấm **Share**.
 </details>
 
 <details>
@@ -101,7 +113,7 @@ Phiên Wayland không cho ứng dụng biết vị trí các cửa sổ, nên b�
 </details>
 
 <details>
-<summary><b>Ảnh lưu ở đâu?</b></summary>
+<summary><b>Ảnh và video lưu ở đâu?</b></summary>
 <br>
 
 Trong thư mục `Screenshots` cạnh ứng dụng; trên macOS là `Pictures/UniCap`. Bạn đổi được trong Cài đặt.
@@ -124,6 +136,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.4.0** (27/12/2026)
+
+- Quay video vùng chọn: nhấn `R` để quay, nhấn phím tắt lần nữa để dừng, có trên Windows, macOS, Ubuntu và Linux Mint
+- Vẽ mũi tên, khung, chữ, số ngay trên vùng đang quay
+- Trên Windows và macOS, lưu xong có ô báo vị trí file, nhấp vào để mở thư mục
 
 **1.3.1** (26/12/2026)
 
@@ -150,7 +168,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## English
 
-UniCap is a small, free screenshot tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
+UniCap is a small, free screenshot and screen recording tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
 
 ---
 
