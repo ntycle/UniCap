@@ -36,10 +36,10 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
-| **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap-macOS.zip) | 1,6 MB |
-| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-Ubuntu.tar.gz) | 1 MB |
-| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-LinuxMint.tar.gz) | 1 MB |
+| **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap.zip) | 0,2 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.zip) | 1,6 MB |
+| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 1 MB |
+| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 1 MB |
 
 Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
