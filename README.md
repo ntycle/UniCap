@@ -32,8 +32,6 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 | **Siêu nhanh** | Nhấn phím tắt, màn hình chụp hiện ra sau khoảng **0,06 giây** |
 | **Ít tốn RAM** | Quay video liền 4 phút trên Linux Mint chỉ dùng khoảng **5,6 MB** RAM |
 
-<sub>Số đo của chúng tôi: tốc độ đo trên Windows với hai màn hình Full HD, máy khác có thể chênh lệch. RAM đo khi quay vùng 640x400 trên Linux Mint, là hệ điều hành tốn ít nhất; Windows và macOS dùng nhiều hơn.</sub>
-
 ## Tải về
 
 | Hệ điều hành | File tải | Dung lượng |
@@ -190,4 +188,3 @@ UniCap is a free, ultra-light and ultra-fast screenshot and screen recording too
 Tài trợ bởi [quanlytro.net](https://quanlytro.net) - Quản Lý Phòng Trọ Miễn Phí
 
 </div>
-
