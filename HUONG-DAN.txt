@@ -1,4 +1,6 @@
-UNICAP 1.4.0 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.1 - Chụp, quay video, đánh dấu, dán vào chat
+
+NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
 1. Mở UniCap.exe (chạy ở khay hệ thống, cạnh đồng hồ).
 2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
@@ -36,7 +38,6 @@ Nhấp vào chữ (công cụ 8) để sửa ngay tại chỗ đó, kéo để b
 Dùng được mũi tên, Home, End, Delete; giữ Shift để bôi đen, giữ Ctrl để nhảy cả từ, Ctrl+A để bôi hết.
 
 ĐỔI PHÍM TẮT: nhấp phải biểu tượng ở khay > Cài đặt > Đổi phím.
-ENGLISH: Cài đặt > nút "English" để chuyển giao diện sang tiếng Anh.
 MỞ CỬA SỔ: nhấp đúp file exe hoặc biểu tượng ở khay (chỉ có một bản chạy).
 Biểu tượng ở khay: nhấp một lần để chụp, nhấp phải để mở menu.
 CHẠY CÙNG WINDOWS: Cài đặt > đánh dấu "Khởi động cùng Windows" (có cả trong menu khay).

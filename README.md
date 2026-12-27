@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.0-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.1-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -29,7 +29,7 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 
 | | |
 |---|---|
-| **Siêu nhẹ** | Bản Windows là một file khoảng **0,5 MB**, tải về chỉ 0,2 MB |
+| **Siêu nhẹ** | Bản Windows là một file khoảng **0,3 MB**, tải về chỉ 0,2 MB |
 | **Siêu nhanh** | Nhấn phím tắt, màn hình chụp hiện ra sau khoảng **0,06 giây** |
 | **Ít tốn RAM** | Quay video liền 4 phút trên Linux Mint chỉ dùng khoảng **5,6 MB** RAM |
 
@@ -38,15 +38,15 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,4 MB |
-| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 1 MB |
-| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 1 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,2 MB |
+| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 0,8 MB |
+| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 0,8 MB |
 
 Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
 ## Cách dùng
 
-1. **Mở ứng dụng.** Trên Windows và Linux, giải nén file tải về rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (Linux). Trên macOS, mở file `.dmg`, kéo `UniCap` sang **Applications**, rồi xem [cách mở lần đầu](#mở-lần-đầu-trên-macos).
+1. **Mở ứng dụng.** Trên Windows và Linux, giải nén file tải về rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (Linux). Trên macOS, mở file `.dmg`, kéo `UniCap` sang **Applications**, rồi xem [cách mở lần đầu](#mở-lần-đầu-trên-macos). Ứng dụng mở ra bằng tiếng Anh, bấm nút **Tiếng Việt** trong cửa sổ Settings để đổi.
 2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng, hoặc nhấp vào một cửa sổ để chụp cả cửa sổ đó.
 3. **Đánh dấu.** Thêm mũi tên, khung, chữ, số thứ tự...
 4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat (macOS: `Cmd+V`).
@@ -65,7 +65,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 
 1. Mở `UniCap` trong thư mục **Applications**. Khi macOS báo chặn, bấm **Done**.
 2. Mở **System Settings > Privacy & Security**, kéo xuống dưới, bấm **Open Anyway**.
-3. Trong cửa sổ UniCap, bấm **Mở trang cấp quyền**, bật UniCap trong danh sách, rồi quay lại bấm **Mở lại UniCap**.
+3. Trong cửa sổ UniCap, bấm **Open permission page**, bật UniCap trong danh sách, rồi quay lại bấm **Restart UniCap**.
 
 ## Tính năng
 
@@ -77,7 +77,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Sửa lại được:** dời, sửa, xoá, hoàn tác hình đã vẽ
 - **Lưu ảnh PNG** khi cần giữ lại
 - **Đổi phím tắt** theo ý bạn
-- **Tiếng Việt và tiếng Anh**
+- **Tiếng Anh và tiếng Việt**, đổi bằng một nút
 - **Mang theo được:** chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
 
 ## Phím tắt khi đang chụp
@@ -149,6 +149,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
+**1.4.1** (28/12/2026)
+
+- Cửa sổ Cài đặt có giao diện mới, có biểu tượng và dễ nhìn hơn
+- Nhẹ hơn: bản Windows còn khoảng 0,3 MB (trước 0,5 MB), bản Linux và macOS cũng gọn hơn khoảng một phần năm
+- Mở lần đầu bằng tiếng Anh, bấm nút **Tiếng Việt** để đổi; ai đang dùng tiếng Việt thì vẫn giữ nguyên
+
 **1.4.0** (27/12/2026)
 
 - Quay video vùng chọn: nhấn `R` để quay, nhấn phím tắt lần nữa để dừng, có trên Windows, macOS, Ubuntu và Linux Mint
@@ -184,7 +190,7 @@ UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và
 
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.5 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.3 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
