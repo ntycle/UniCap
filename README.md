@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.2-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.3-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -54,7 +54,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 ### Quay video
 
 1. Nhấn `Ctrl+Shift+Z`, chọn vùng rồi nhấn `R` (hoặc nút tròn đỏ).
-2. Muốn vẽ khi đang quay, bấm một công cụ trên thanh quay. Nhấn `Esc` để trở lại dùng chuột bình thường.
+2. Muốn vẽ khi đang quay, bấm một công cụ trên thanh quay. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
 3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
 
 Video chưa có âm thanh. Trên macOS cần bản 12.3 trở lên. Trên Linux Mint, dùng phiên Cinnamon thường, phiên Wayland chưa quay được.
@@ -73,7 +73,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Đánh dấu:** mũi tên, đường thẳng, khung, elip, bút vẽ, bút dạ quang, chữ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
-- **Làm mờ** số điện thoại, email, địa chỉ
+- **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
 - **Sửa lại được:** dời, sửa, xoá, hoàn tác hình đã vẽ
 - **Lưu ảnh PNG** khi cần giữ lại
 - **Đổi phím tắt** theo ý bạn
@@ -148,6 +148,13 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.4.3** (29/12/2026)
+
+- Làm mờ ngay khi đang quay video: bấm nút Làm mờ rồi kéo một khung lên chỗ cần che, phần bên trong không vào video
+- Thanh công cụ gọn hơn, còn một hàng: bảng màu và độ dày chỉ hiện khi bạn bấm một công cụ
+- Mũi tên có dáng mới, thon và rõ hướng hơn
+- Trên Linux Mint Xfce đã tắt hiệu ứng cửa sổ, vẽ khi đang quay nay dùng được
 
 **1.4.2** (28/12/2026)
 

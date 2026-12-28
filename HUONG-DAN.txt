@@ -1,4 +1,4 @@
-UNICAP 1.4.2 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.3 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -12,6 +12,8 @@ QUAY VIDEO
 1. Nhấn Ctrl+Shift+Z, chọn vùng rồi nhấn R (hoặc nút tròn đỏ).
 2. Muốn vẽ khi đang quay: bấm một công cụ trên thanh quay rồi vẽ ngay trong vùng.
    Nhấn Esc hoặc nhấp phải để trở lại dùng chuột bình thường, hình đã vẽ vẫn còn.
+   Che thông tin riêng: bấm nút Làm mờ (phím 0) rồi kéo một khung. Khung đứng yên một chỗ,
+   nên hãy kéo đủ rộng nếu trang còn cuộn. Phần quay trước khi kéo khung vẫn thấy rõ.
 3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
    Video MP4 (60 hình/giây, chưa có âm thanh) nằm trong thư mục lưu, cùng chỗ với ảnh.
 Muốn chữ trong video to và nét hơn: phóng to nội dung (Ctrl và +) trước khi quay.
