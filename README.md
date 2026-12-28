@@ -17,9 +17,7 @@
 
 [Tải về](#tải-về) · [Cách dùng](#cách-dùng) · [Phím tắt](#phím-tắt-khi-đang-chụp) · [Hỏi đáp](#hỏi-đáp) · [English](#english)
 
-<img src="gioi-thieu.png" alt="UniCap đang chụp: vùng chọn có khung đỏ, mũi tên, ghi chú, số thứ tự và cột số điện thoại đã làm mờ">
-
-<sub>Giao diện khi đang chụp. Số liệu trong ảnh là dữ liệu mẫu.</sub>
+<img src="gioi-thieu.png" alt="UniCap">
 
 </div>
 
