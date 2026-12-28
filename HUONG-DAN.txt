@@ -1,4 +1,4 @@
-UNICAP 1.4.1 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.2 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -43,4 +43,5 @@ Biểu tượng ở khay: nhấp một lần để chụp, nhấp phải để m
 CHẠY CÙNG WINDOWS: Cài đặt > đánh dấu "Khởi động cùng Windows" (có cả trong menu khay).
 MANG SANG MÁY KHÁC: thoát ứng dụng rồi chép cả thư mục này.
   Mỗi máy cần tự bật "Khởi động cùng Windows" một lần.
+  Bấm Thoát thì lần sau UniCap không tự chạy nữa; tự mở lại UniCap thì mục này có hiệu lực trở lại.
   Trước khi xoá ứng dụng, hãy bỏ đánh dấu mục này.
