@@ -1,4 +1,4 @@
-UNICAP 1.4.4 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.5 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -14,20 +14,33 @@ QUAY VIDEO
    Nhấn Esc hoặc nhấp phải để trở lại dùng chuột bình thường, hình đã vẽ vẫn còn.
    Che thông tin riêng: bấm nút Làm mờ (phím 0) rồi kéo một khung. Khung đứng yên một chỗ,
    nên hãy kéo đủ rộng nếu trang còn cuộn. Phần quay trước khi kéo khung vẫn thấy rõ.
+   Đổi công cụ bằng phím: Ctrl kèm số ghi ở góc mỗi nút (Ctrl+5 là khung), Ctrl+1 để trở lại dùng chuột.
+   Nhấn Delete khi đang vẽ để xoá hết hình.
 3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
    Video MP4 (60 hình/giây, chưa có âm thanh) nằm trong thư mục lưu, cùng chỗ với ảnh.
 Muốn chữ trong video to và nét hơn: phóng to nội dung (Ctrl và +) trước khi quay.
 Hình đã vẽ và chỗ đã làm mờ trước khi nhấn R được giữ lại trong video.
 
+CHỤP CẢ TRANG DÀI (CHỤP CUỘN)
+1. Nhấn Ctrl+Shift+Z, chọn vùng có nội dung cần cuộn rồi nhấn D (hoặc nút cuộn, bên trái nút tròn đỏ).
+2. Tự cuộn trang xuống từ từ, UniCap ghép dần thành một ảnh dài.
+   Thanh báo "Chưa nối được" thì cuộn ngược lên một chút rồi cuộn xuống chậm hơn.
+3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút chép để xong: ảnh nằm sẵn để dán và cũng được lưu vào thư mục ảnh.
+   Nút lưu thì chỉ lưu file, nút X thì bỏ.
+
 CÔNG CỤ
 1 Chọn/dời/sửa   2 Bút   3 Đường thẳng   4 Mũi tên   5 Khung
 6 Elip   7 Dạ quang   8 Chữ   9 Đánh số   0 Làm mờ
+Mũi tên ghi kích thước <-- 1200 mm -->: nhấn 4 hai lần (hoặc nút cạnh bảng màu), kéo rồi gõ chữ.
+Xoay chữ, khung, mũi tên...: chọn công cụ 1, nhấp vào hình rồi kéo nút tròn phía trên hình.
+Giữ Shift để xoay từng nấc 15 độ.
 
 PHÍM TẮT KHI ĐANG CHỤP
 Enter hoặc Ctrl+C     Chép ảnh và đóng
 Ctrl+Enter            Chép ngay cả khi đang gõ chữ
 Ctrl+S                Lưu PNG vào thư mục ảnh
 R                     Quay video vùng đang chọn
+D                     Chụp cuộn vùng đang chọn
 Ctrl+Z / Ctrl+Y       Hoàn tác / làm lại
 Ctrl+A                Chọn cả màn hình đang trỏ chuột
 Giữ Shift khi vẽ      Hình vuông, tròn, đường thẳng ngay ngắn

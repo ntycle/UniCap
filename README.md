@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.4-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.5-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -27,7 +27,7 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 
 | | |
 |---|---|
-| **Siêu nhẹ** | Bản Windows là một file khoảng **0,3 MB**, tải về chỉ 0,2 MB |
+| **Siêu nhẹ** | Bản Windows là một file khoảng **0,4 MB**, tải về chỉ 0,2 MB |
 | **Siêu nhanh** | Nhấn phím tắt, màn hình chụp hiện ra sau khoảng **0,06 giây** |
 | **Ít tốn RAM** | Quay video liền 4 phút trên Linux Mint chỉ dùng khoảng **5,6 MB** RAM |
 
@@ -36,9 +36,9 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,2 MB |
-| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 0,8 MB |
-| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 0,8 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,3 MB |
+| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 0,9 MB |
+| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 0,9 MB |
 
 Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
@@ -57,6 +57,16 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 
 Video chưa có âm thanh. Trên macOS cần bản 12.3 trở lên. Trên Linux Mint, dùng phiên Cinnamon thường, phiên Wayland chưa quay được.
 
+Khi đang quay, nhấn `Ctrl` kèm số để đổi công cụ (số ghi ở góc mỗi nút), `Ctrl+1` để trở lại dùng chuột.
+
+### Chụp cả trang dài
+
+1. Nhấn `Ctrl+Shift+Z`, chọn vùng có nội dung cần cuộn rồi nhấn `D` (hoặc nút cuộn, bên trái nút tròn đỏ).
+2. Tự cuộn trang xuống từ từ. Nếu thanh báo **Lost track**, cuộn ngược lên một chút rồi đi chậm hơn.
+3. Nhấn `Ctrl+Shift+Z` lần nữa. Ảnh dài nằm sẵn để dán và cũng được lưu vào thư mục ảnh.
+
+Các điều kiện trên macOS và Linux Mint giống như khi quay video.
+
 ### Mở lần đầu trên macOS
 
 macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quyền chụp màn hình. Bạn chỉ cần làm một lần:
@@ -68,11 +78,13 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 ## Tính năng
 
 - **Chụp một vùng, một cửa sổ** hoặc cả màn hình
+- **Chụp cuộn** cả trang web, tài liệu, đoạn chat dài thành một ảnh
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Đánh dấu:** mũi tên, đường thẳng, khung, elip, bút vẽ, bút dạ quang, chữ
+- **Mũi tên ghi kích thước** `<-- 1200 mm -->` cho bản vẽ, sơ đồ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
-- **Sửa lại được:** dời, sửa, xoá, hoàn tác hình đã vẽ
+- **Sửa lại được:** dời, xoay, sửa, xoá, hoàn tác hình đã vẽ
 - **Lưu ảnh PNG** khi cần giữ lại, hoặc tự động lưu mỗi lần chép (bật trong Cài đặt)
 - **Đổi phím tắt** theo ý bạn
 - **Tiếng Anh và tiếng Việt**, đổi bằng một nút
@@ -85,6 +97,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Enter` hoặc `Ctrl+C` | Chép ảnh và đóng |
 | `Ctrl+S` | Lưu file PNG |
 | `R` | Quay video vùng đang chọn |
+| `D` | Chụp cuộn vùng đang chọn |
 | `Ctrl+Z` / `Ctrl+Y` | Hoàn tác / làm lại |
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
@@ -147,6 +160,14 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
+**1.4.5** (29/12/2026)
+
+- Chụp cuộn: ghép cả trang web, tài liệu hay đoạn chat dài thành một ảnh. Chọn vùng, nhấn `D` rồi tự cuộn trang
+- Xoay chữ, khung, mũi tên và các hình đã vẽ
+- Mũi tên ghi kích thước `<-- 1200 mm -->` để ghi chú bản vẽ
+- Đổi công cụ bằng phím `Ctrl` kèm số khi đang quay video, trỏ chuột vào nút thì hiện chú thích
+- Windows: quay video nhẹ máy hơn, hình đều hơn; máy chuyển sang chế độ ngủ thì video đang quay được lưu lại
+
 **1.4.4** (29/12/2026)
 
 - Tự động lưu ảnh: bật trong Cài đặt, mỗi lần chép thì ảnh được lưu thêm một file PNG vào thư mục ảnh (mặc định tắt)
@@ -208,7 +229,7 @@ UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và
 
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.3 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video, keeping what you have already drawn (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
