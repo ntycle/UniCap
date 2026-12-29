@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.3-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.4-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -52,7 +52,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 ### Quay video
 
 1. Nhấn `Ctrl+Shift+Z`, chọn vùng rồi nhấn `R` (hoặc nút tròn đỏ).
-2. Muốn vẽ khi đang quay, bấm một công cụ trên thanh quay. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
+2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
 3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
 
 Video chưa có âm thanh. Trên macOS cần bản 12.3 trở lên. Trên Linux Mint, dùng phiên Cinnamon thường, phiên Wayland chưa quay được.
@@ -73,7 +73,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
 - **Sửa lại được:** dời, sửa, xoá, hoàn tác hình đã vẽ
-- **Lưu ảnh PNG** khi cần giữ lại
+- **Lưu ảnh PNG** khi cần giữ lại, hoặc tự động lưu mỗi lần chép (bật trong Cài đặt)
 - **Đổi phím tắt** theo ý bạn
 - **Tiếng Anh và tiếng Việt**, đổi bằng một nút
 - **Mang theo được:** chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
@@ -147,6 +147,11 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
+**1.4.4** (29/12/2026)
+
+- Tự động lưu ảnh: bật trong Cài đặt, mỗi lần chép thì ảnh được lưu thêm một file PNG vào thư mục ảnh (mặc định tắt)
+- Vẽ hoặc làm mờ trước rồi mới nhấn `R`: các chi tiết đó được giữ lại trong video ngay từ hình đầu tiên, và vẫn hoàn tác được
+
 **1.4.3** (29/12/2026)
 
 - Làm mờ ngay khi đang quay video: bấm nút Làm mờ rồi kéo một khung lên chỗ cần che, phần bên trong không vào video
@@ -203,7 +208,7 @@ UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và
 
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.3 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.3 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `R` instead to record the area as an MP4 video, keeping what you have already drawn (no sound yet), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 

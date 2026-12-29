@@ -1,4 +1,4 @@
-UNICAP 1.4.3 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.4 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -17,7 +17,7 @@ QUAY VIDEO
 3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
    Video MP4 (60 hình/giây, chưa có âm thanh) nằm trong thư mục lưu, cùng chỗ với ảnh.
 Muốn chữ trong video to và nét hơn: phóng to nội dung (Ctrl và +) trước khi quay.
-Hình vẽ trước khi nhấn R không vào video.
+Hình đã vẽ và chỗ đã làm mờ trước khi nhấn R được giữ lại trong video.
 
 CÔNG CỤ
 1 Chọn/dời/sửa   2 Bút   3 Đường thẳng   4 Mũi tên   5 Khung
@@ -39,6 +39,8 @@ Khi gõ chữ: Enter để xong, Shift+Enter để xuống dòng.
 Nhấp vào chữ (công cụ 8) để sửa ngay tại chỗ đó, kéo để bôi đen, nhấp đúp để bôi cả từ.
 Dùng được mũi tên, Home, End, Delete; giữ Shift để bôi đen, giữ Ctrl để nhảy cả từ, Ctrl+A để bôi hết.
 
+TỰ ĐỘNG LƯU ẢNH: đánh dấu "Auto-save copied images" (Tự động lưu ảnh khi chép) trong Cài đặt.
+Mỗi lần chép, ảnh được lưu thêm một file PNG vào thư mục ảnh. Mục này mặc định tắt.
 ĐỔI PHÍM TẮT: nhấp phải biểu tượng ở khay > Cài đặt > Đổi phím.
 MỞ CỬA SỔ: nhấp đúp file exe hoặc biểu tượng ở khay (chỉ có một bản chạy).
 Biểu tượng ở khay: nhấp một lần để chụp, nhấp phải để mở menu.
