@@ -1,4 +1,4 @@
-UNICAP 1.4.5 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.6 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -17,7 +17,10 @@ QUAY VIDEO
    Đổi công cụ bằng phím: Ctrl kèm số ghi ở góc mỗi nút (Ctrl+5 là khung), Ctrl+1 để trở lại dùng chuột.
    Nhấn Delete khi đang vẽ để xoá hết hình.
 3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
-   Video MP4 (60 hình/giây, chưa có âm thanh) nằm trong thư mục lưu, cùng chỗ với ảnh.
+   Video MP4 (60 hình/giây) nằm trong thư mục lưu, cùng chỗ với ảnh.
+THU TIẾNG: bấm nút loa (tiếng máy tính) hoặc nút micro trên thanh quay, bật tắt được ngay khi đang quay.
+   Cả hai mặc định tắt; UniCap nhớ lựa chọn cho lần quay sau.
+   Vạch nhỏ dưới nút là mức tiếng. Chấm vàng: chưa thu được (chưa cắm micro hoặc chưa được cho phép).
 Muốn chữ trong video to và nét hơn: phóng to nội dung (Ctrl và +) trước khi quay.
 Hình đã vẽ và chỗ đã làm mờ trước khi nhấn R được giữ lại trong video.
 
@@ -34,6 +37,7 @@ CÔNG CỤ
 Mũi tên ghi kích thước <-- 1200 mm -->: nhấn 4 hai lần (hoặc nút cạnh bảng màu), kéo rồi gõ chữ.
 Xoay chữ, khung, mũi tên...: chọn công cụ 1, nhấp vào hình rồi kéo nút tròn phía trên hình.
 Giữ Shift để xoay từng nấc 15 độ.
+Khung, elip đặc màu: nhấn 5 hoặc 6 thêm lần nữa (hoặc nút cạnh bảng màu).
 
 PHÍM TẮT KHI ĐANG CHỤP
 Enter hoặc Ctrl+C     Chép ảnh và đóng
@@ -54,6 +58,9 @@ Dùng được mũi tên, Home, End, Delete; giữ Shift để bôi đen, giữ 
 
 TỰ ĐỘNG LƯU ẢNH: đánh dấu "Auto-save copied images" (Tự động lưu ảnh khi chép) trong Cài đặt.
 Mỗi lần chép, ảnh được lưu thêm một file PNG vào thư mục ảnh. Mục này mặc định tắt.
+HỎI CHỖ LƯU: đánh dấu "Ask where to save" (Hỏi chỗ lưu khi bấm Lưu) thì mỗi lần bấm Lưu, UniCap hỏi tên và chỗ lưu ảnh.
+LƯU VÙNG CHỌN: đánh dấu "Remember selected area" thì lần chụp sau chọn sẵn đúng vùng của lần trước.
+  Kéo ra ngoài để chọn vùng khác, hoặc nhấn chuột phải để bỏ chọn.
 ĐỔI PHÍM TẮT: nhấp phải biểu tượng ở khay > Cài đặt > Đổi phím.
 MỞ CỬA SỔ: nhấp đúp file exe hoặc biểu tượng ở khay (chỉ có một bản chạy).
 Biểu tượng ở khay: nhấp một lần để chụp, nhấp phải để mở menu.
