@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.7-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.8-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -36,9 +36,9 @@ UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kè
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap.zip) | 0,2 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,4 MB |
-| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 0,9 MB |
-| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 0,9 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.dmg**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-macOS.dmg) | 1,5 MB |
+| **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-Ubuntu.tar.gz) | 1,0 MB |
+| **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/releases/latest/download/UniCap-LinuxMint.tar.gz) | 1,0 MB |
 
 Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
@@ -61,6 +61,16 @@ Trên macOS, quay video cần bản 12.3 trở lên, thu tiếng máy tính cầ
 
 Khi đang quay, nhấn `Ctrl` kèm số để đổi công cụ (số ghi ở góc mỗi nút), `Ctrl+1` để trở lại dùng chuột.
 
+**Hiệu ứng chuột:** khi bắt đầu quay, năm hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp (chuột trái hay chuột phải), tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Linux, vòng sáng, vòng nhấp và hình nút vừa nhấp chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
+
+### Ghim ảnh để đối chiếu
+
+Chọn vùng rồi nhấn `P` (hoặc nút ghim ở giữa, phía trên vùng chọn). Ảnh nằm nổi trên các cửa sổ khác:
+
+- Kéo để dời, lăn chuột để phóng to, thu nhỏ.
+- Giữ `Ctrl` và lăn chuột để làm trong, nhìn xuyên xuống bên dưới.
+- Nhấp đúp hoặc bấm nút X để đóng.
+
 ### Chụp cả trang dài
 
 1. Nhấn `Ctrl+Shift+Z`, chọn vùng có nội dung cần cuộn rồi nhấn `D` (hoặc nút cuộn, bên trái nút tròn đỏ).
@@ -81,9 +91,12 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 
 - **Chụp một vùng, một cửa sổ** hoặc cả màn hình, có kính lúp để canh chính xác từng điểm ảnh
 - **Chụp cuộn** cả trang web, tài liệu, đoạn chat dài thành một ảnh
+- **Ghim ảnh lên màn hình** để đối chiếu thông tin trong lúc làm việc khác
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Thu tiếng** máy tính và micro khi quay video, bật tắt lúc nào cũng được
+- **Hiệu ứng chuột** trong video: vòng sáng quanh con trỏ, vòng lan ra khi nhấp, hình chuột trái hay phải, tiếng nhấp, kính lúp
 - **Đánh dấu:** mũi tên, đường thẳng, khung và elip (viền hoặc đặc màu), bút vẽ, bút dạ quang, chữ
+- **Mũi tên kèm chữ:** vẽ mũi tên xong gõ luôn lời ghi chú
 - **Mũi tên ghi kích thước** `<-- 1200 mm -->` cho bản vẽ, sơ đồ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
@@ -102,6 +115,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+S` | Lưu file PNG |
 | `R` | Quay video vùng đang chọn |
 | `D` | Chụp cuộn vùng đang chọn |
+| `P` | Ghim vùng đang chọn lên màn hình |
 | `Ctrl+Z` / `Ctrl+Y` | Hoàn tác / làm lại |
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
@@ -163,6 +177,15 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.4.8** (30/12/2026)
+
+- Ghim ảnh lên màn hình: chọn vùng rồi nhấn `P` hoặc nút ghim, ảnh nằm nổi trên các cửa sổ khác để đối chiếu thông tin. Kéo để dời, lăn chuột để phóng to thu nhỏ, giữ `Ctrl` và lăn để làm trong
+- Mũi tên kèm chữ: vẽ mũi tên xong gõ chữ được ngay
+- Hiệu ứng chuột khi quay video: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp là chuột trái hay chuột phải, thêm tiếng nhấp chuột, giữ `Ctrl` để hiện kính lúp ngay tại con trỏ. Các nút hiện sẵn khi bắt đầu quay
+- Kính lúp gọn và đỡ rối hơn: chỉ hiện khi bạn kéo chậm lại để canh, kéo nhanh thì tự ẩn. Muốn hiện ngay thì giữ `Ctrl`
+- Bấm phím tắt khi màn hình chụp đang mở mà chưa vẽ gì: chụp lại ngay
+- Chữ và số trên nút của thanh công cụ nét hơn
 
 **1.4.7** (30/12/2026)
 
@@ -247,7 +270,7 @@ UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và
 
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (computer sound and microphone are optional), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `P` to pin the area on top of other windows for quick reference, `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (computer sound and microphone are optional), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
