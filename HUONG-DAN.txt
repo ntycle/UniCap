@@ -1,9 +1,9 @@
-UNICAP 1.4.6 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.7 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
 1. Mở UniCap.exe (chạy ở khay hệ thống, cạnh đồng hồ).
-2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
+2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng (có kính lúp để canh chính xác).
    Muốn chụp cả một cửa sổ: rê chuột tới cửa sổ đó cho sáng lên rồi nhấp một cái.
 3. Vẽ mũi tên, khung, chữ... rồi nhấn Enter để chép.
 4. Nhấn Ctrl+V trong ô chat.

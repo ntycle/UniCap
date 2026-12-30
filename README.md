@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.6-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.7-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -79,7 +79,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 
 ## Tính năng
 
-- **Chụp một vùng, một cửa sổ** hoặc cả màn hình
+- **Chụp một vùng, một cửa sổ** hoặc cả màn hình, có kính lúp để canh chính xác từng điểm ảnh
 - **Chụp cuộn** cả trang web, tài liệu, đoạn chat dài thành một ảnh
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Thu tiếng** máy tính và micro khi quay video, bật tắt lúc nào cũng được
@@ -163,6 +163,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.4.7** (30/12/2026)
+
+- Kính lúp khi chọn vùng: phóng to chỗ con trỏ để canh đúng từng điểm ảnh, tự nằm ngoài vùng đang chọn
+- Thanh công cụ gọn hơn khoảng 12%, đỡ chiếm chỗ trên màn hình 2K
+- Chọn viền hay đặc màu cho khung, elip: bấm là đổi ngay
 
 **1.4.6** (30/12/2026)
 
