@@ -183,10 +183,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 - Ghim ảnh lên màn hình: chọn vùng rồi nhấn `P` hoặc nút ghim, ảnh nằm nổi trên các cửa sổ khác để đối chiếu thông tin. Kéo để dời, lăn chuột để phóng to thu nhỏ, giữ `Ctrl` và lăn để làm trong
 - Mũi tên kèm chữ: vẽ mũi tên xong gõ chữ được ngay
 - Hiệu ứng chuột khi quay video: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp là chuột trái hay chuột phải, thêm tiếng nhấp chuột, giữ `Ctrl` để hiện kính lúp ngay tại con trỏ. Các nút hiện sẵn khi bắt đầu quay
-- Kính lúp gọn và đỡ rối hơn: chỉ hiện khi bạn kéo chậm lại để canh, kéo nhanh thì tự ẩn. Muốn hiện ngay thì giữ `Ctrl`
+- Kính lúp gọn và đỡ rối hơn: trên Windows chỉ hiện khi giữ `Ctrl`. Trên macOS và Linux còn tự hiện khi bạn kéo chậm lại để canh
 - Bấm phím tắt khi màn hình chụp đang mở mà chưa vẽ gì: chụp lại ngay
 - Chữ và số trên nút của thanh công cụ nét hơn
 - Gõ được tiếng Việt bằng bộ gõ Telex có sẵn của Windows
+- Bản Windows: khi quay video, hình con chuột nhỏ luôn đi theo con trỏ và sáng đúng nút đang nhấp (trái đỏ, phải xanh, giữa vàng), thấy rõ cả nhấp đúp
+- Bản Windows: chọn Làm mờ thì hàng màu sắc tự ẩn cho gọn
 
 **1.4.7** (30/12/2026)
 
