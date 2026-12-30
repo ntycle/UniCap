@@ -186,6 +186,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 - Kính lúp gọn và đỡ rối hơn: chỉ hiện khi bạn kéo chậm lại để canh, kéo nhanh thì tự ẩn. Muốn hiện ngay thì giữ `Ctrl`
 - Bấm phím tắt khi màn hình chụp đang mở mà chưa vẽ gì: chụp lại ngay
 - Chữ và số trên nút của thanh công cụ nét hơn
+- Gõ được tiếng Việt bằng bộ gõ Telex có sẵn của Windows
 
 **1.4.7** (30/12/2026)
 
