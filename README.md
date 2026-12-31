@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.9-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.5.0-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -177,6 +177,13 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.5.0** (31/12/2026)
+
+- Con trỏ to có thêm hình bàn tay chỉ 👆, chọn bằng nút nằm sau các chấm màu
+- Con trỏ to nét hơn, viền rõ trên cả nền sáng lẫn nền tối
+- Chữ ghi chú dễ đọc hơn trên nền gần giống màu chữ: viền dày và rõ, tự đổi sáng hoặc tối theo nền
+- Bản này có trên Windows trước. macOS và Linux đang là bản 1.4.9, sẽ cập nhật sau
 
 **1.4.9** (31/12/2026)
 
