@@ -181,7 +181,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 **1.4.9** (31/12/2026)
 
 - Khung kèm chữ: vẽ khung xong gõ luôn lời ghi chú, chữ nằm ngay ngoài khung. Nhấn `5` thêm hai lần, hoặc bấm nút khung có chữ A
-- Con trỏ to khi quay video: con trỏ gấp đôi, dễ thấy trên mọi nền. Bản Windows chọn được sáu màu: vàng, đen, hồng, xanh lá, xanh dương, trắng. Quay xong thì trở lại như cũ. Trên Linux, con trỏ to chỉ thấy trong video
+- Con trỏ to khi quay video: con trỏ gấp đôi, dễ thấy trên mọi nền. Chọn được sáu màu: vàng, đen, hồng, xanh lá, xanh dương, trắng. Quay xong thì trở lại như cũ. Trên Linux, con trỏ to chỉ thấy trong video
 - Ổn định hơn: sửa vài trường hợp ứng dụng tự đóng, như bấm `Esc` lúc đang gõ chữ cho mũi tên
 - macOS và Linux: kính lúp chỉ hiện khi giữ `Ctrl` cho đỡ rối; khi quay video, hình con chuột nhỏ luôn đi theo con trỏ và sáng đúng nút đang nhấp (trái đỏ, phải xanh, giữa vàng); chọn Làm mờ thì hàng màu sắc tự ẩn
 
