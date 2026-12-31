@@ -20,9 +20,9 @@ QUAY VIDEO
    Video MP4 (60 hình/giây) nằm trong thư mục lưu, cùng chỗ với ảnh.
 
 HIỆU ỨNG CHUỘT: sáu nút nằm sẵn dưới nút con trỏ khi bắt đầu quay (bấm nút con trỏ hoặc Ctrl+1 để cất, mở):
-   làm nổi con trỏ, con trỏ to màu vàng, làm nổi cú nhấp, hình con chuột nhỏ đi theo con trỏ cho biết đang nhấp nút trái hay phải, tiếng nhấp chuột, kính lúp.
+   làm nổi con trỏ, con trỏ to, làm nổi cú nhấp, hình con chuột nhỏ đi theo con trỏ cho biết đang nhấp nút trái hay phải, tiếng nhấp chuột, kính lúp.
    Mặc định tắt, UniCap nhớ lựa chọn.
-   Con trỏ to thay luôn con trỏ của Windows tới khi quay xong.
+   Con trỏ to thay luôn con trỏ của Windows tới khi quay xong. Bật lên thì chọn được màu ở bên phải: vàng, đen, hồng, xanh lá, xanh dương, trắng.
    Kính lúp: giữ Ctrl để phóng to chỗ con trỏ, ngắm xong thì nhả Ctrl rồi nhấp.
 
 THU TIẾNG: bấm nút loa (tiếng máy tính) hoặc nút micro trên thanh quay, bật tắt được ngay khi đang quay.

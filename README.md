@@ -61,7 +61,7 @@ Trên macOS, quay video cần bản 12.3 trở lên, thu tiếng máy tính cầ
 
 Khi đang quay, nhấn `Ctrl` kèm số để đổi công cụ (số ghi ở góc mỗi nút), `Ctrl+1` để trở lại dùng chuột.
 
-**Hiệu ứng chuột:** khi bắt đầu quay, sáu hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, con trỏ to màu vàng, làm nổi cú nhấp, hình con chuột cho biết đang nhấp nút nào, tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Windows và macOS, con trỏ to thay con trỏ của máy tới khi quay xong. Trên Linux, vòng sáng, con trỏ to, vòng nhấp và hình con chuột chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
+**Hiệu ứng chuột:** khi bắt đầu quay, sáu hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, con trỏ to dễ thấy, làm nổi cú nhấp, hình con chuột cho biết đang nhấp nút nào, tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Windows và macOS, con trỏ to thay con trỏ của máy tới khi quay xong. Trên Linux, vòng sáng, con trỏ to, vòng nhấp và hình con chuột chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
 
 ### Ghim ảnh để đối chiếu
 
@@ -181,7 +181,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 **1.4.9** (31/12/2026)
 
 - Khung kèm chữ: vẽ khung xong gõ luôn lời ghi chú, chữ nằm ngay ngoài khung. Nhấn `5` thêm hai lần, hoặc bấm nút khung có chữ A
-- Con trỏ to khi quay video: con trỏ gấp đôi, màu vàng, dễ thấy trên mọi nền. Quay xong thì trở lại như cũ. Trên Linux, con trỏ to chỉ thấy trong video
+- Con trỏ to khi quay video: con trỏ gấp đôi, dễ thấy trên mọi nền. Bản Windows chọn được sáu màu: vàng, đen, hồng, xanh lá, xanh dương, trắng. Quay xong thì trở lại như cũ. Trên Linux, con trỏ to chỉ thấy trong video
 - Ổn định hơn: sửa vài trường hợp ứng dụng tự đóng, như bấm `Esc` lúc đang gõ chữ cho mũi tên
 - macOS và Linux: kính lúp chỉ hiện khi giữ `Ctrl` cho đỡ rối; khi quay video, hình con chuột nhỏ luôn đi theo con trỏ và sáng đúng nút đang nhấp (trái đỏ, phải xanh, giữa vàng); chọn Làm mờ thì hàng màu sắc tự ẩn
 
