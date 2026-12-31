@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.8-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.4.9-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -61,7 +61,7 @@ Trên macOS, quay video cần bản 12.3 trở lên, thu tiếng máy tính cầ
 
 Khi đang quay, nhấn `Ctrl` kèm số để đổi công cụ (số ghi ở góc mỗi nút), `Ctrl+1` để trở lại dùng chuột.
 
-**Hiệu ứng chuột:** khi bắt đầu quay, năm hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp (chuột trái hay chuột phải), tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Linux, vòng sáng, vòng nhấp và hình nút vừa nhấp chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
+**Hiệu ứng chuột:** khi bắt đầu quay, năm hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp (chuột trái hay chuột phải), tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Bản Windows có thêm con trỏ to màu vàng, thay con trỏ của máy tới khi quay xong. Trên Linux, vòng sáng, vòng nhấp và hình nút vừa nhấp chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
 
 ### Ghim ảnh để đối chiếu
 
@@ -94,9 +94,9 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Ghim ảnh lên màn hình** để đối chiếu thông tin trong lúc làm việc khác
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
 - **Thu tiếng** máy tính và micro khi quay video, bật tắt lúc nào cũng được
-- **Hiệu ứng chuột** trong video: vòng sáng quanh con trỏ, vòng lan ra khi nhấp, hình chuột trái hay phải, tiếng nhấp, kính lúp
+- **Hiệu ứng chuột** trong video: vòng sáng quanh con trỏ, vòng lan ra khi nhấp, con trỏ to dễ thấy, hình chuột trái hay phải, tiếng nhấp, kính lúp
 - **Đánh dấu:** mũi tên, đường thẳng, khung và elip (viền hoặc đặc màu), bút vẽ, bút dạ quang, chữ
-- **Mũi tên kèm chữ:** vẽ mũi tên xong gõ luôn lời ghi chú
+- **Mũi tên, khung kèm chữ:** vẽ xong gõ luôn lời ghi chú
 - **Mũi tên ghi kích thước** `<-- 1200 mm -->` cho bản vẽ, sơ đồ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
@@ -177,6 +177,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.4.9** (31/12/2026, hiện có trên Windows; macOS và Linux đang ở bản 1.4.8, sẽ cập nhật sau)
+
+- Khung kèm chữ: vẽ khung xong gõ luôn lời ghi chú, chữ nằm ngay ngoài khung. Nhấn `5` thêm hai lần, hoặc bấm nút khung có chữ A
+- Con trỏ to khi quay video: con trỏ gấp đôi, màu vàng, dễ thấy trên mọi nền. Quay xong thì trở lại như cũ
+- Ổn định hơn: sửa vài trường hợp ứng dụng tự đóng, như bấm `Esc` lúc đang gõ chữ cho mũi tên
 
 **1.4.8** (30/12/2026)
 

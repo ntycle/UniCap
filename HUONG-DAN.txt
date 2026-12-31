@@ -1,4 +1,4 @@
-UNICAP 1.4.8 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.9 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -19,9 +19,10 @@ QUAY VIDEO
 3. Nhấn Ctrl+Shift+Z lần nữa hoặc nút Dừng để kết thúc.
    Video MP4 (60 hình/giây) nằm trong thư mục lưu, cùng chỗ với ảnh.
 
-HIỆU ỨNG CHUỘT: năm nút nằm sẵn dưới nút con trỏ khi bắt đầu quay (bấm nút con trỏ hoặc Ctrl+1 để cất, mở):
-   làm nổi con trỏ, làm nổi cú nhấp, hình con chuột nhỏ đi theo con trỏ cho biết đang nhấp nút trái hay phải, tiếng nhấp chuột, kính lúp.
+HIỆU ỨNG CHUỘT: sáu nút nằm sẵn dưới nút con trỏ khi bắt đầu quay (bấm nút con trỏ hoặc Ctrl+1 để cất, mở):
+   làm nổi con trỏ, con trỏ to màu vàng, làm nổi cú nhấp, hình con chuột nhỏ đi theo con trỏ cho biết đang nhấp nút trái hay phải, tiếng nhấp chuột, kính lúp.
    Mặc định tắt, UniCap nhớ lựa chọn.
+   Con trỏ to thay luôn con trỏ của Windows tới khi quay xong.
    Kính lúp: giữ Ctrl để phóng to chỗ con trỏ, ngắm xong thì nhả Ctrl rồi nhấp.
 
 THU TIẾNG: bấm nút loa (tiếng máy tính) hoặc nút micro trên thanh quay, bật tắt được ngay khi đang quay.
@@ -51,6 +52,7 @@ Mũi tên ghi kích thước <-- 1200 mm -->: nhấn 4 ba lần (hoặc nút c�
 Xoay chữ, khung, mũi tên...: chọn công cụ 1, nhấp vào hình rồi kéo nút tròn phía trên hình.
 Giữ Shift để xoay từng nấc 15 độ.
 Khung, elip đặc màu: nhấn 5 hoặc 6 thêm lần nữa (hoặc nút cạnh bảng màu).
+Khung kèm chữ: nhấn 5 thêm hai lần (hoặc nút khung có chữ A cạnh bảng màu), kéo khung xong gõ chữ luôn, chữ nằm ngoài khung. Enter: xong, Esc: chỉ giữ khung.
 
 PHÍM TẮT KHI ĐANG CHỤP
 Enter hoặc Ctrl+C     Chép ảnh và đóng
