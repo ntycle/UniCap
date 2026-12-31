@@ -61,7 +61,7 @@ Trên macOS, quay video cần bản 12.3 trở lên, thu tiếng máy tính cầ
 
 Khi đang quay, nhấn `Ctrl` kèm số để đổi công cụ (số ghi ở góc mỗi nút), `Ctrl+1` để trở lại dùng chuột.
 
-**Hiệu ứng chuột:** khi bắt đầu quay, sáu hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, con trỏ to dễ thấy, làm nổi cú nhấp, hình con chuột cho biết đang nhấp nút nào, tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Windows và macOS, con trỏ to thay con trỏ của máy tới khi quay xong. Trên Linux, vòng sáng, con trỏ to, vòng nhấp và hình con chuột chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
+**Hiệu ứng chuột:** khi bắt đầu quay, sáu hiệu ứng nằm sẵn dưới nút con trỏ: làm nổi con trỏ, con trỏ to dễ thấy (mũi tên hoặc bàn tay chỉ, sáu màu), làm nổi cú nhấp, hình con chuột cho biết đang nhấp nút nào, tiếng nhấp chuột, kính lúp. Bấm nút con trỏ hoặc `Ctrl+1` để cất hay mở lại. Khi bật kính lúp, giữ `Ctrl` để phóng to chỗ con trỏ, ngắm xong thì nhả `Ctrl` rồi nhấp. Tất cả mặc định tắt. Trên Windows và macOS, con trỏ to thay con trỏ của máy tới khi quay xong. Trên Linux, vòng sáng, con trỏ to, vòng nhấp và hình con chuột chỉ thấy trong video, và các hiệu ứng này cần phiên Xorg.
 
 ### Ghim ảnh để đối chiếu
 
@@ -180,10 +180,9 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 **1.5.0** (31/12/2026)
 
-- Con trỏ to có thêm hình bàn tay chỉ 👆, chọn bằng nút nằm sau các chấm màu
+- Con trỏ to có thêm hình bàn tay chỉ 👆, chọn bằng nút nằm sau các chấm màu. Trên Linux, con trỏ to chỉ hiện trong video
 - Con trỏ to nét hơn, viền rõ trên cả nền sáng lẫn nền tối
 - Chữ ghi chú dễ đọc hơn trên nền gần giống màu chữ: viền dày và rõ, tự đổi sáng hoặc tối theo nền
-- Bản này có trên Windows trước. macOS và Linux đang là bản 1.4.9, sẽ cập nhật sau
 
 **1.4.9** (31/12/2026)
 

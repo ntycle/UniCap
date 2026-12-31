@@ -1,4 +1,4 @@
-UNICAP 1.5.0 - Chụp, quay video, đánh dấu, dán vào chat
+UNICAP 1.4.9 - Chụp, quay video, đánh dấu, dán vào chat
 
 NGÔN NGỮ: ứng dụng mở ra bằng tiếng Anh. Bấm nút "Tiếng Việt" trong cửa sổ Settings để đổi sang tiếng Việt.
 
@@ -22,7 +22,7 @@ QUAY VIDEO
 HIỆU ỨNG CHUỘT: sáu nút nằm sẵn dưới nút con trỏ khi bắt đầu quay (bấm nút con trỏ hoặc Ctrl+1 để cất, mở):
    làm nổi con trỏ, con trỏ to, làm nổi cú nhấp, hình con chuột nhỏ đi theo con trỏ cho biết đang nhấp nút trái hay phải, tiếng nhấp chuột, kính lúp.
    Mặc định tắt, UniCap nhớ lựa chọn.
-   Con trỏ to thay luôn con trỏ của Windows tới khi quay xong. Bật lên thì chọn được màu ở bên phải: vàng, đen, hồng, xanh lá, xanh dương, trắng. Nút bàn tay phía sau các màu đổi mũi tên thành bàn tay chỉ.
+   Con trỏ to thay luôn con trỏ của Windows tới khi quay xong. Bật lên thì chọn được màu ở bên phải: vàng, đen, hồng, xanh lá, xanh dương, trắng.
    Kính lúp: giữ Ctrl để phóng to chỗ con trỏ, ngắm xong thì nhả Ctrl rồi nhấp.
 
 THU TIẾNG: bấm nút loa (tiếng máy tính) hoặc nút micro trên thanh quay, bật tắt được ngay khi đang quay.
