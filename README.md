@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.5.0-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.5.1-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -55,6 +55,8 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
 3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
 
+**Tạm dừng:** bấm nút hai vạch hoặc `Alt+P` (macOS: `Option+P`), bấm lần nữa để quay tiếp. Khung đổi sang màu vàng khi đang dừng. Phần tạm dừng không có trong video. Trên Linux phiên Wayland, hãy dùng nút.
+
 Muốn video có tiếng, bấm nút **loa** (tiếng máy tính) hoặc **micro** trên thanh quay, bật tắt được ngay khi đang quay. Cả hai mặc định tắt.
 
 Trên macOS, quay video cần bản 12.3 trở lên, thu tiếng máy tính cần bản 13 trở lên. Trên Linux Mint, dùng phiên Cinnamon thường, phiên Wayland chưa quay được.
@@ -93,6 +95,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Chụp cuộn** cả trang web, tài liệu, đoạn chat dài thành một ảnh
 - **Ghim ảnh lên màn hình** để đối chiếu thông tin trong lúc làm việc khác
 - **Quay video** vùng chọn ra file MP4, tối đa 60 hình/giây, vẽ được ngay khi đang quay
+- **Tạm dừng, quay tiếp** trong cùng một video
 - **Thu tiếng** máy tính và micro khi quay video, bật tắt lúc nào cũng được
 - **Hiệu ứng chuột** trong video: vòng sáng quanh con trỏ, vòng lan ra khi nhấp, con trỏ to dễ thấy, hình chuột trái hay phải, tiếng nhấp, kính lúp
 - **Đánh dấu:** mũi tên, đường thẳng, khung và elip (viền hoặc đặc màu), bút vẽ, bút dạ quang, chữ
@@ -177,6 +180,10 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.5.1** (01/01/2027)
+
+- Tạm dừng rồi quay tiếp trong cùng một video: bấm nút hai vạch trên thanh quay hoặc `Alt+P` (macOS: `Option+P`). Phần tạm dừng không có trong video, và bạn có thể vẽ sẵn trong lúc dừng
 
 **1.5.0** (31/12/2026)
 
@@ -286,7 +293,7 @@ UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và
 
 ## English
 
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `P` to pin the area on top of other windows for quick reference, `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (computer sound and microphone are optional), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `P` to pin the area on top of other windows for quick reference, `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (computer sound and microphone are optional, and you can pause and resume with the pause button or `Alt+P`, `Option+P` on macOS), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
