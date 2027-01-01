@@ -52,7 +52,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 ### Quay video
 
 1. Nhấn `Ctrl+Shift+Z`, chọn vùng rồi nhấn `R` (hoặc nút tròn đỏ).
-2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Trên Windows, nút mũi tên bốn chiều dùng để dời hoặc sửa hình đã vẽ. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
+2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Nút mũi tên bốn chiều dùng để dời hoặc sửa hình đã vẽ. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
 3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
 
 **Tạm dừng:** bấm nút hai vạch hoặc `Alt+P` (macOS: `Option+P`), bấm lần nữa để quay tiếp. Khung đổi sang màu vàng khi đang dừng. Phần tạm dừng không có trong video. Trên Linux phiên Wayland, hãy dùng nút.
@@ -123,13 +123,13 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
 | Mũi tên, `Home`, `End` khi gõ chữ | Dời con trỏ; giữ `Shift` để bôi đen |
-| Giữ `Ctrl` khi chọn vùng | Hiện kính lúp, chuột đi chậm lại (Windows); thêm phím mũi tên để nhích từng điểm |
-| Giữ `Ctrl` rồi kéo một hình | Nhân bản hình đó (Windows) |
+| Giữ `Ctrl` khi chọn vùng | Hiện kính lúp, chuột đi chậm lại (trừ Linux phiên Wayland); thêm phím mũi tên để nhích từng điểm |
+| Giữ `Ctrl` rồi kéo một hình | Nhân bản hình đó |
 | Giữ `Shift` khi vẽ | Hình vuông, hình tròn, đường thẳng ngay ngắn |
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
 | `Esc` | Thoát |
 
-Trên macOS, dùng `Cmd` thay cho `Ctrl` trong bảng này. Phím bắt đầu chụp vẫn là `Ctrl+Shift+Z`.
+Trên macOS, dùng `Cmd` thay cho `Ctrl` trong bảng này, trừ kính lúp: vẫn giữ `Ctrl`, còn phím mũi tên thì bấm không cần `Ctrl`. Phím bắt đầu chụp vẫn là `Ctrl+Shift+Z`.
 
 Hướng dẫn đầy đủ nằm trong file `HUONG-DAN.txt` của mỗi bản tải về.
 
@@ -183,7 +183,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
-**1.5.2** (01/01/2027, bản Windows)
+**1.5.2** (01/01/2027)
 
 - **Nhân bản hình:** giữ `Ctrl` rồi kéo một hình đã vẽ
 - **Dời và sửa hình ngay khi đang quay video**
