@@ -123,6 +123,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
 | Mũi tên, `Home`, `End` khi gõ chữ | Dời con trỏ; giữ `Shift` để bôi đen |
+| Giữ `Ctrl` khi chọn vùng | Hiện kính lúp, chuột đi chậm lại (Windows); thêm phím mũi tên để nhích từng điểm |
 | Giữ `Ctrl` rồi kéo một hình | Nhân bản hình đó (Windows) |
 | Giữ `Shift` khi vẽ | Hình vuông, hình tròn, đường thẳng ngay ngắn |
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
@@ -186,6 +187,8 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 - **Nhân bản hình:** giữ `Ctrl` rồi kéo một hình đã vẽ
 - **Dời và sửa hình ngay khi đang quay video**
+- **Canh vùng chọn chính xác hơn:** giữ `Ctrl` thì chuột đi chậm lại, phím mũi tên nhích từng điểm
+- Dễ nhận ra lúc bắt đầu chụp hơn khi có ứng dụng đang mở toàn màn hình
 - Nhẹ hơn, quay video đỡ tốn bộ nhớ hơn trên một số máy
 
 **1.5.1** (01/01/2027)
