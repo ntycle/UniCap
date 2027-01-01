@@ -7,7 +7,7 @@
 **Chụp và quay màn hình, đánh dấu, dán vào chat.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.5.1-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.5.2-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -23,7 +23,7 @@
 
 ## Siêu nhẹ, siêu nhanh nhờ Rust
 
-UniCap viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không kèm trình duyệt hay bộ thư viện nặng nào.
+UniCap viết bằng **Rust**, mở là chạy, không cần cài đặt.
 
 | | |
 |---|---|
@@ -52,7 +52,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 ### Quay video
 
 1. Nhấn `Ctrl+Shift+Z`, chọn vùng rồi nhấn `R` (hoặc nút tròn đỏ).
-2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
+2. Hình đã vẽ và chỗ đã làm mờ trước khi nhấn `R` được giữ lại trong video. Muốn vẽ thêm khi đang quay, bấm một công cụ trên thanh quay. Trên Windows, nút mũi tên bốn chiều dùng để dời hoặc sửa hình đã vẽ. Nút **Làm mờ** che thông tin riêng ngay trong video. Nhấn `Esc` để trở lại dùng chuột bình thường.
 3. Nhấn `Ctrl+Shift+Z` lần nữa hoặc nút **Dừng**. Video MP4 nằm trong thư mục lưu, cùng chỗ với ảnh.
 
 **Tạm dừng:** bấm nút hai vạch hoặc `Alt+P` (macOS: `Option+P`), bấm lần nữa để quay tiếp. Khung đổi sang màu vàng khi đang dừng. Phần tạm dừng không có trong video. Trên Linux phiên Wayland, hãy dùng nút.
@@ -103,7 +103,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Mũi tên ghi kích thước** `<-- 1200 mm -->` cho bản vẽ, sơ đồ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ, cả trong ảnh lẫn khi đang quay video
-- **Sửa lại được:** dời, xoay, sửa, xoá, hoàn tác hình đã vẽ
+- **Sửa lại được:** dời, nhân bản, xoay, sửa, xoá, hoàn tác hình đã vẽ
 - **Lưu ảnh PNG** khi cần giữ lại, hoặc tự động lưu mỗi lần chép (bật trong Cài đặt)
 - **Lưu vùng chọn:** lần chụp sau chọn sẵn đúng vùng của lần trước (bật trong Cài đặt)
 - **Đổi phím tắt** theo ý bạn
@@ -123,6 +123,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
 | Mũi tên, `Home`, `End` khi gõ chữ | Dời con trỏ; giữ `Shift` để bôi đen |
+| Giữ `Ctrl` rồi kéo một hình | Nhân bản hình đó (Windows) |
 | Giữ `Shift` khi vẽ | Hình vuông, hình tròn, đường thẳng ngay ngắn |
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
 | `Esc` | Thoát |
@@ -181,111 +182,48 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
+**1.5.2** (01/01/2027, bản Windows)
+
+- **Nhân bản hình:** giữ `Ctrl` rồi kéo một hình đã vẽ
+- **Dời và sửa hình ngay khi đang quay video**
+- Nhẹ hơn, quay video đỡ tốn bộ nhớ hơn trên một số máy
+
 **1.5.1** (01/01/2027)
 
-- Tạm dừng rồi quay tiếp trong cùng một video: bấm nút hai vạch trên thanh quay hoặc `Alt+P` (macOS: `Option+P`). Phần tạm dừng không có trong video, và bạn có thể vẽ sẵn trong lúc dừng
+- Tạm dừng rồi quay tiếp trong cùng một video
 
 **1.5.0** (31/12/2026)
 
-- Con trỏ to có thêm hình bàn tay chỉ 👆, chọn bằng nút nằm sau các chấm màu. Trên Linux, con trỏ to chỉ hiện trong video
-- Con trỏ to nét hơn, viền rõ trên cả nền sáng lẫn nền tối
-- Chữ ghi chú dễ đọc hơn trên nền gần giống màu chữ: viền dày và rõ, tự đổi sáng hoặc tối theo nền
+- Con trỏ to hình bàn tay chỉ 👆 khi quay video
+- Chữ ghi chú dễ đọc hơn
 
 **1.4.9** (31/12/2026)
 
-- Khung kèm chữ: vẽ khung xong gõ luôn lời ghi chú, chữ nằm ngay ngoài khung. Nhấn `5` thêm hai lần, hoặc bấm nút khung có chữ A
-- Con trỏ to khi quay video: con trỏ gấp đôi, dễ thấy trên mọi nền. Chọn được sáu màu: vàng, đen, hồng, xanh lá, xanh dương, trắng. Quay xong thì trở lại như cũ. Trên Linux, con trỏ to chỉ thấy trong video
-- Ổn định hơn: sửa vài trường hợp ứng dụng tự đóng, như bấm `Esc` lúc đang gõ chữ cho mũi tên
-- macOS và Linux: kính lúp chỉ hiện khi giữ `Ctrl` cho đỡ rối; khi quay video, hình con chuột nhỏ luôn đi theo con trỏ và sáng đúng nút đang nhấp (trái đỏ, phải xanh, giữa vàng); chọn Làm mờ thì hàng màu sắc tự ẩn
+- Khung kèm chữ
+- Con trỏ to sáu màu khi quay video
 
 **1.4.8** (30/12/2026)
 
-- Ghim ảnh lên màn hình: chọn vùng rồi nhấn `P` hoặc nút ghim, ảnh nằm nổi trên các cửa sổ khác để đối chiếu thông tin. Kéo để dời, lăn chuột để phóng to thu nhỏ, giữ `Ctrl` và lăn để làm trong
-- Mũi tên kèm chữ: vẽ mũi tên xong gõ chữ được ngay
-- Hiệu ứng chuột khi quay video: làm nổi con trỏ, làm nổi cú nhấp, hiện nút vừa nhấp là chuột trái hay chuột phải, thêm tiếng nhấp chuột, giữ `Ctrl` để hiện kính lúp ngay tại con trỏ. Các nút hiện sẵn khi bắt đầu quay
-- Kính lúp gọn và đỡ rối hơn: trên Windows chỉ hiện khi giữ `Ctrl`
-- Bấm phím tắt khi màn hình chụp đang mở mà chưa vẽ gì: chụp lại ngay
-- Chữ và số trên nút của thanh công cụ nét hơn
-- Gõ được tiếng Việt bằng bộ gõ Telex có sẵn của Windows
-- Bản Windows: khi quay video, hình con chuột nhỏ luôn đi theo con trỏ và sáng đúng nút đang nhấp (trái đỏ, phải xanh, giữa vàng), thấy rõ cả nhấp đúp
-- Bản Windows: chọn Làm mờ thì hàng màu sắc tự ẩn cho gọn
+- Ghim ảnh lên màn hình để đối chiếu thông tin
+- Mũi tên kèm chữ
+- Hiệu ứng chuột khi quay video
 
-**1.4.7** (30/12/2026)
+**1.4.5 đến 1.4.7** (29 và 30/12/2026)
 
-- Kính lúp khi chọn vùng: phóng to chỗ con trỏ để canh đúng từng điểm ảnh, tự nằm ngoài vùng đang chọn
-- Thanh công cụ gọn hơn khoảng 12%, đỡ chiếm chỗ trên màn hình 2K
-- Chọn viền hay đặc màu cho khung, elip: bấm là đổi ngay
+- Chụp cuộn cả trang dài
+- Quay video có tiếng
+- Xoay hình, mũi tên ghi kích thước, hình đặc màu, kính lúp
 
-**1.4.6** (30/12/2026)
+**1.4.0 đến 1.4.4** (27 đến 29/12/2026)
 
-- Quay video có tiếng: thu tiếng máy tính, micro, hoặc cả hai. Bật tắt bằng hai nút trên thanh quay, mặc định tắt
-- Lưu vùng chọn: bật trong Cài đặt, lần chụp sau chọn sẵn đúng vùng của lần trước
-- Hỏi chỗ lưu khi bấm Lưu: bật trong Cài đặt nếu bạn muốn tự đặt tên và chọn nơi lưu từng ảnh
-- Khung và elip đặc màu: nhấn `5` hoặc `6` thêm lần nữa
-- Linux Mint Xfce: màn hình chụp nay phủ kín cả thanh tác vụ
+- Quay video, vẽ và làm mờ ngay khi đang quay
+- Tự động lưu ảnh
+- Giao diện mới, có tiếng Anh và tiếng Việt
 
-**1.4.5** (29/12/2026)
+**1.0 đến 1.3** (24 đến 26/12/2026)
 
-- Chụp cuộn: ghép cả trang web, tài liệu hay đoạn chat dài thành một ảnh. Chọn vùng, nhấn `D` rồi tự cuộn trang
-- Xoay chữ, khung, mũi tên và các hình đã vẽ
-- Mũi tên ghi kích thước `<-- 1200 mm -->` để ghi chú bản vẽ
-- Đổi công cụ bằng phím `Ctrl` kèm số khi đang quay video, trỏ chuột vào nút thì hiện chú thích
-- Windows: quay video nhẹ máy hơn, hình đều hơn; máy chuyển sang chế độ ngủ thì video đang quay được lưu lại
-
-**1.4.4** (29/12/2026)
-
-- Tự động lưu ảnh: bật trong Cài đặt, mỗi lần chép thì ảnh được lưu thêm một file PNG vào thư mục ảnh (mặc định tắt)
-- Vẽ hoặc làm mờ trước rồi mới nhấn `R`: các chi tiết đó được giữ lại trong video ngay từ hình đầu tiên, và vẫn hoàn tác được
-
-**1.4.3** (29/12/2026)
-
-- Làm mờ ngay khi đang quay video: bấm nút Làm mờ rồi kéo một khung lên chỗ cần che, phần bên trong không vào video
-- Thanh công cụ gọn hơn, còn một hàng: bảng màu và độ dày chỉ hiện khi bạn bấm một công cụ
-- Mũi tên có dáng mới, thon và rõ hướng hơn
-- Trên Linux Mint Xfce đã tắt hiệu ứng cửa sổ, vẽ khi đang quay nay dùng được
-
-**1.4.2** (28/12/2026)
-
-- Thanh công cụ có giao diện mới: hai hàng nút đều nhau, biểu tượng cùng một kiểu nét, ba nút Quay, Lưu, Sao chép nằm chung một chỗ
-- Bật máy không còn tự hiện cửa sổ Cài đặt: nếu phím tắt bị ứng dụng khác dùng, UniCap chỉ báo bằng một ô nhỏ ở góc màn hình
-- Bấm **Thoát** thì lần sau UniCap không tự chạy cùng máy, tới khi bạn tự mở lại
-- Trên Windows và macOS, mở bản mới thì bản cũ đang chạy tự đóng, và chỉ bản mới khởi động cùng máy
-- Trên macOS, UniCap báo ngay khi phím bạn chọn đang được hệ thống dùng (vd. Cmd+Shift+4)
-
-**1.4.1** (28/12/2026)
-
-- Cửa sổ Cài đặt có giao diện mới, có biểu tượng và dễ nhìn hơn
-- Nhẹ hơn: bản Windows còn khoảng 0,3 MB (trước 0,5 MB), bản Linux và macOS cũng gọn hơn khoảng một phần năm
-- Mở lần đầu bằng tiếng Anh, bấm nút **Tiếng Việt** để đổi; ai đang dùng tiếng Việt thì vẫn giữ nguyên
-
-**1.4.0** (27/12/2026)
-
-- Quay video vùng chọn: nhấn `R` để quay, nhấn phím tắt lần nữa để dừng, có trên Windows, macOS, Ubuntu và Linux Mint
-- Vẽ mũi tên, khung, chữ, số ngay trên vùng đang quay
-- Trên Windows và macOS, lưu xong có ô báo vị trí file, nhấp vào để mở thư mục
-
-**1.3.1** (26/12/2026)
-
-- Sửa chữ ở giữa câu: nhấp vào chỗ cần sửa, kéo để bôi đen, nhấp đúp để bôi cả từ, dùng được phím mũi tên, Home, End và Delete
-- Chữ trên nền tối sạch và nét hơn: viền quanh chữ chỉ hiện khi màu chữ gần giống màu nền
-- File Windows nhẹ hơn, còn khoảng 0,4 MB
-
-**1.3.0** (26/12/2026)
-
-- Chụp cả một cửa sổ: rê chuột cho cửa sổ sáng lên rồi nhấp một cái (trên Linux cần phiên Xorg)
-- Chữ ghi chú sắc nét hơn, viền quanh chữ mỏng hơn
-- Khung, đường thẳng và mũi tên ngang dọc có mép rõ, không còn viền mờ
-- Vẽ mượt hơn trên màn hình lớn, tốn ít bộ nhớ hơn khi chụp
-- Bản Windows hiện màn hình chụp nhanh hơn ở lần chụp đầu tiên
-
-**1.1.0** (25/12/2026)
-
-- Thêm bản cho macOS, Ubuntu và Linux Mint (beta)
-- Hiện số phiên bản trên cửa sổ Cài đặt và trong thuộc tính file
-
-**1.0**
-
-- Bản đầu tiên cho Windows
+- Bản đầu tiên cho Windows, rồi macOS, Ubuntu và Linux Mint (beta)
+- Chụp cả một cửa sổ bằng một cú nhấp
 
 ## Giấy phép
 
