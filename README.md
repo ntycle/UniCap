@@ -106,7 +106,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Sửa lại được:** dời, nhân bản, xoay, sửa, xoá, hoàn tác hình đã vẽ
 - **Lưu ảnh PNG** khi cần giữ lại, hoặc tự động lưu mỗi lần chép (bật trong Cài đặt)
 - **Lưu vùng chọn:** lần chụp sau chọn sẵn đúng vùng của lần trước (bật trong Cài đặt)
-- **Đổi phím tắt** theo ý bạn
+- **Đổi phím tắt** theo ý bạn; trên Windows dùng được cả `Win+Shift+S` thay Snipping Tool (bật trong Cài đặt)
 - **Tiếng Anh và tiếng Việt**, đổi bằng một nút
 - **Mang theo được:** chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
 
@@ -143,6 +143,13 @@ Hướng dẫn đầy đủ nằm trong file `HUONG-DAN.txt` của mỗi bản t
 </details>
 
 <details>
+<summary><b>Dùng Win+Shift+S để mở UniCap trên Windows?</b></summary>
+<br>
+
+Trong Cài đặt, đánh dấu ô **Win+Shift+S mở UniCap**, rồi đăng xuất và đăng nhập lại Windows một lần. Khi bật, `Win+S` (tìm kiếm) tạm nghỉ; bấm phím `Win` rồi gõ chữ vẫn tìm được. Bỏ đánh dấu rồi đăng nhập lại là trở về như cũ.
+</details>
+
+<details>
 <summary><b>Ubuntu hoặc Linux Mint hỏi quyền chụp màn hình?</b></summary>
 <br>
 
@@ -176,7 +183,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 <summary><b>Gỡ ứng dụng thế nào?</b></summary>
 <br>
 
-- **Windows:** tắt "Khởi động cùng Windows" nếu đã bật, thoát ứng dụng rồi xoá thư mục.
+- **Windows:** tắt "Khởi động cùng Windows" và ô `Win+Shift+S` nếu đã bật, thoát ứng dụng rồi xoá thư mục.
 - **macOS:** tắt "Khởi động cùng máy" nếu đã bật, thoát UniCap từ thanh menu rồi xoá ứng dụng.
 - **Linux:** chạy `./UniCap --uninstall` rồi xoá thư mục.
 </details>
@@ -185,6 +192,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 **1.5.2** (01/01/2027)
 
+- **Dùng `Win+Shift+S` để mở UniCap** thay Snipping Tool (Windows, cập nhật 02/01/2027, bật trong Cài đặt)
 - **Nhân bản hình:** giữ `Ctrl` rồi kéo một hình đã vẽ
 - **Dời và sửa hình ngay khi đang quay video**
 - **Canh vùng chọn chính xác hơn:** giữ `Ctrl` thì chuột đi chậm lại, phím mũi tên nhích từng điểm
