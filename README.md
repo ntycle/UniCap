@@ -15,7 +15,7 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-beta-69A84F)
 
-[Tải về](#tải-về) · [Cách dùng](#cách-dùng) · [Phím tắt](#phím-tắt-khi-đang-chụp) · [Hỏi đáp](#hỏi-đáp) · [English](#english)
+[Tải về](#tải-về) · [Cách dùng](#cách-dùng) · [Phím tắt](#phím-tắt-khi-đang-chụp) · [Hỏi đáp](#hỏi-đáp) · [English](README.en.md)
 
 <img src="gioi-thieu.png" alt="UniCap">
 
@@ -239,10 +239,6 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 ## Giấy phép
 
 UniCap là phần mềm miễn phí (freeware), dùng được cho cá nhân và công ty. Bạn được chia sẻ nguyên bản, không được bán, sửa đổi hay đổi tên. Xem [LICENSE](LICENSE) và [thư viện của bên thứ ba](THIRD-PARTY.txt).
-
-## English
-
-UniCap is a free, ultra-light and ultra-fast screenshot and screen recording tool written in **Rust** (the Windows app is a single file of about 0.4 MB) for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. Press `P` to pin the area on top of other windows for quick reference, `D` to capture a long page while you scroll, or `R` to record the area as an MP4 video, keeping what you have already drawn (computer sound and microphone are optional, and you can pause and resume with the pause button or `Alt+P`, `Option+P` on macOS), and `Ctrl+Shift+Z` again to stop. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. The interface is in English by default; click **Tiếng Việt** in Settings for Vietnamese. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 
