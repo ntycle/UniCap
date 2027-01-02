@@ -123,7 +123,7 @@ macOS blocks apps that are not registered with Apple, and asks for permission to
 | `Ctrl+A` | Select the whole screen |
 | `1` to `9`, `0` | Switch tools |
 | Arrow keys, `Home`, `End` while typing | Move the cursor; hold `Shift` to select text |
-| Hold `Ctrl` while selecting an area | Show the magnifier and slow the mouse down (except in a Wayland session on Linux); add the arrow keys to move one pixel at a time. Windows also shows full-screen guide lines and snaps to edges |
+| Hold `Ctrl` while selecting an area | Show the magnifier and full-screen guide lines; move slowly and the mouse slows down and snaps to edges; add the arrow keys to move one pixel at a time. A Wayland session on Linux has only the magnifier and guide lines |
 | Hold `Ctrl` and drag a shape | Duplicate it |
 | Hold `Shift` while drawing | Perfect squares and circles, straight lines |
 | Mouse wheel | Change line thickness or text size |
@@ -200,7 +200,7 @@ In the title bar of the Settings window.
 - **Open UniCap with `Win+Shift+S`** instead of Snipping Tool (Windows, updated January 2, 2027; turn on in Settings)
 - **Duplicate a shape:** hold `Ctrl` and drag it
 - **Move and edit drawings while recording**
-- **More precise selection:** hold `Ctrl` to slow the mouse down, and use the arrow keys to move one pixel at a time. On Windows (updated January 2, 2027) you also get full-screen guide lines and snapping to the edges of boxes, table cells, buttons and images
+- **More precise selection:** hold `Ctrl` to slow the mouse down, and use the arrow keys to move one pixel at a time. Updated January 2, 2027: full-screen guide lines, and snapping to the edges of boxes, table cells, buttons and images
 - Easier to see that a capture has started when an app fills the screen
 - Lighter, and recording uses less memory on some computers
 

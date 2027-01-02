@@ -123,7 +123,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
 | Mũi tên, `Home`, `End` khi gõ chữ | Dời con trỏ; giữ `Shift` để bôi đen |
-| Giữ `Ctrl` khi chọn vùng | Hiện kính lúp, chuột đi chậm lại (trừ Linux phiên Wayland); thêm phím mũi tên để nhích từng điểm. Trên Windows có thêm đường kẻ hết màn hình và tự hút vào mép |
+| Giữ `Ctrl` khi chọn vùng | Hiện kính lúp và hai đường kẻ hết màn hình; rê chậm thì chuột đi chậm lại và tự hút vào mép; thêm phím mũi tên để nhích từng điểm. Linux phiên Wayland chỉ có kính lúp và đường kẻ |
 | Giữ `Ctrl` rồi kéo một hình | Nhân bản hình đó |
 | Giữ `Shift` khi vẽ | Hình vuông, hình tròn, đường thẳng ngay ngắn |
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
@@ -195,7 +195,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 - **Dùng `Win+Shift+S` để mở UniCap** thay Snipping Tool (Windows, cập nhật 02/01/2027, bật trong Cài đặt)
 - **Nhân bản hình:** giữ `Ctrl` rồi kéo một hình đã vẽ
 - **Dời và sửa hình ngay khi đang quay video**
-- **Canh vùng chọn chính xác hơn:** giữ `Ctrl` thì chuột đi chậm lại, phím mũi tên nhích từng điểm. Trên Windows (cập nhật 02/01/2027) còn có hai đường kẻ hết màn hình để so thẳng hàng, và tự hút vào mép khung, ô bảng, nút, ảnh
+- **Canh vùng chọn chính xác hơn:** giữ `Ctrl` thì chuột đi chậm lại, phím mũi tên nhích từng điểm. Cập nhật 02/01/2027: có thêm hai đường kẻ hết màn hình để so thẳng hàng, và tự hút vào mép khung, ô bảng, nút, ảnh
 - Dễ nhận ra lúc bắt đầu chụp hơn khi có ứng dụng đang mở toàn màn hình
 - Nhẹ hơn, quay video đỡ tốn bộ nhớ hơn trên một số máy
 
